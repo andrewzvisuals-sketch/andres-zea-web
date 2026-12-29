@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Andrés Zea Visuals</title>
+<meta name="claude:search" content="Página web de Andrés Zea Visuals, editor de video y motion designer en Medellín. Muestra trabajos con enlace al video, servicios, forma de trabajo y un formulario corto que arma el mensaje de WhatsApp para pedir cotización. Estilo oscuro con dorado y retrato de portada. También: portafolio, sitio web, landing.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Edición de video, animación y cobertura de eventos para empresas. Casos de éxito, cursos online, videoblogs y reels. Medellín y remoto.">
+<link rel="canonical" href="https://andreszea.xyz/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Andrés Zea Visuals">
+<meta property="og:description" content="Edición de video, animación y cobertura de eventos para empresas. Medellín y remoto.">
+<meta property="og:url" content="https://andreszea.xyz/">
+<meta property="og:image" content="https://andreszea.xyz/assets/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8'/%3E%3Cpath d='M16 6l7 7-7 7-7-7zM9 23h14v3H9z' fill='%23C9962E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap">
+<style>
+:root{--bg:#0A0908;--card:#161411;--line:#2E2A25;--ink:#EDE7DC;--soft:#B9B2A6;--gold:#C9962E;--field:#A8782A;--g:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:400 17px/1.6 Poppins,Avenir,'Century Gothic',sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:400;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(35px,4.7vw,62px)}
+h2{font-size:clamp(30px,3.6vw,46px)}
+h3{font-weight:400;font-size:20px;line-height:1.3}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:6px}
+.in{max-width:1240px;margin:auto}
+section{padding:clamp(64px,8vw,116px) var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border-radius:14px;background:var(--gold);color:#0A0908;font-weight:500;text-decoration:none;border:0;transition:background .2s}
+.btn:hover{background:#E0AC41}
+.btn.ghost{background:#0a0908b3;color:var(--ink);box-shadow:inset 0 0 0 1px #6b5a38}
+.btn.ghost:hover{background:#2A2116}
+
+header{position:sticky;top:0;z-index:5;background:#0A0908;padding:0 var(--g)}
+header .in{display:flex;align-items:center;gap:30px;min-height:72px}
+header img{height:36px;width:auto}
+nav{margin-left:auto;display:flex;gap:28px}
+nav a{text-decoration:none;font-size:15px;color:var(--soft);padding:12px 0}
+nav a:hover{color:var(--ink)}
+header .btn{min-height:44px;padding:6px 20px;font-size:15px}
+
+.hero{position:relative;padding:0 var(--g);display:flex;min-height:min(780px,calc(100vh - 72px));overflow:hidden}
+.hero>img{position:absolute;right:-9vw;top:0;height:100%;width:82vw;object-fit:cover;object-position:50% 20%;-webkit-mask:linear-gradient(90deg,#0000,#000 42%);mask:linear-gradient(90deg,#0000,#000 42%)}
+.hero .in{position:relative;width:100%;align-self:center;padding:56px 0}
+.hero .txt{max-width:570px}
+.hero p{margin:24px 0 34px;font-size:18px;color:#D8D0C2;max-width:30em}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+
+.nums{background:var(--field);color:#0A0908;padding:34px var(--g)}
+.nums .in{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.nums b{display:block;font-weight:400;font-size:clamp(38px,4.6vw,58px);line-height:1.1;letter-spacing:-.03em}
+.nums span{display:block;line-height:1.35;max-width:15em}
+
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:40px}
+.head p{color:var(--soft);max-width:28em}
+.work{display:grid;grid-template-columns:repeat(6,1fr);gap:34px 18px}
+.work a{grid-column:span 2;display:flex;flex-direction:column;text-decoration:none}
+.work .big{grid-column:span 4}
+.pic{position:relative;overflow:hidden;border-radius:18px;background:var(--card);aspect-ratio:16/9}
+.work .tall .pic{aspect-ratio:auto;flex:1}
+.work .tall img{position:absolute;inset:0}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:transform .5s}
+.work a:hover img{transform:scale(1.03)}
+.cap{display:grid;grid-template-columns:1fr auto;gap:0 14px;margin-top:16px}
+.cap::after{content:"";grid-area:1/2;margin-top:5px;width:0;height:0;align-self:start;border:8px solid #0000;border-left:13px solid var(--gold);border-right:0;transition:transform .2s}
+.work a:hover .cap::after{transform:translateX(4px)}
+.work p{color:var(--soft);font-size:15px}
+
+.serv{background:#000}
+.serv ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.serv li{display:grid;grid-template-columns:5fr 7fr;gap:6px 40px;padding:26px 0;border-bottom:1px solid var(--line)}
+.serv h3{font-size:clamp(22px,2.3vw,29px);letter-spacing:-.01em}
+.serv li p{color:var(--soft)}
+
+.time{display:grid;grid-template-columns:2fr 3fr 4fr 3fr;gap:6px;list-style:none;margin:0;padding:0}
+.time li{display:flex;flex-direction:column}
+.clip{height:92px;border-radius:10px;background:#2A2116;position:relative;display:flex;align-items:end;padding:12px 16px;color:#E9DCBC}
+.clip::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:#6b5122}
+.clip::after{content:"";position:absolute;left:18px;top:20px;width:15px;height:15px;background:var(--gold);transform:rotate(45deg)}
+.time li:last-child .clip{background:var(--field);color:#0A0908}
+.time li:last-child .clip::before{background:#0A0908}
+.time li:last-child .clip::after{background:#0A0908}
+.time p{padding:18px 18px 0 2px;color:var(--soft);font-size:16px}
+
+.me{background:#1D1710}
+.me .in{display:grid;grid-template-columns:5fr 6fr;gap:clamp(30px,6vw,90px);align-items:center}
+.me img{height:auto;border-radius:22px;aspect-ratio:1;object-fit:cover;width:100%}
+.me p{margin-top:20px;color:#D8D0C2;max-width:34em}
+
+#contacto .in{display:grid;grid-template-columns:6fr 5fr;gap:clamp(34px,6vw,90px);align-items:start}
+form{display:grid;gap:26px;margin-top:34px}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+legend,label.f{padding:0;margin-bottom:10px;display:block}
+.chip{position:relative}
+.chip input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.chip span{display:flex;align-items:center;min-height:46px;padding:0 18px;border-radius:12px;box-shadow:inset 0 0 0 1px #4a4338}
+.chip input:checked+span{background:var(--gold);color:#0A0908;box-shadow:none}
+.chip input:focus-visible+span{outline:2px solid var(--ink);outline-offset:3px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+input.t,textarea{width:100%;min-height:52px;padding:13px 16px;border-radius:12px;border:1px solid #4a4338;background:var(--card);color:var(--ink);font:inherit;font-size:16px}
+textarea{min-height:104px;resize:vertical}
+::placeholder{color:#968e81}
+.msg{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,34px);position:sticky;top:96px}
+.msg output{display:block;margin:16px 0 24px;background:#2A2116;border-radius:4px 16px 16px;padding:16px 18px;white-space:pre-line;overflow-wrap:anywhere;font-size:16px}
+.msg .btn{width:100%}
+.msg p{margin-top:22px;font-size:15px;color:var(--soft)}
+.msg p a{color:var(--ink);text-underline-offset:4px}
+
+footer{background:#000;padding:44px var(--g)}
+footer .in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}
+footer img{height:44px;width:auto;margin-right:auto}
+footer a{text-decoration:none;color:var(--soft);padding:10px 0;font-size:15px}
+footer a:hover{color:var(--ink)}
+footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
+
+@media(max-width:900px){
+ .hero{display:block;min-height:0;padding-bottom:20px}
+ .hero>img{position:relative;right:auto;left:calc(-1*var(--g));width:100vw;max-width:none;height:min(88vw,480px);object-position:52% 0;-webkit-mask:linear-gradient(#000 62%,#0000);mask:linear-gradient(#000 62%,#0000)}
+ .hero .in{padding:0 0 44px;margin-top:-34px}
+ .hero p{margin:18px 0 26px;font-size:17px}
+ .hero .txt{max-width:640px}
+ nav{display:none}header .btn{margin-left:auto}
+ .work{grid-template-columns:1fr 1fr}.work a{grid-column:span 1}.work .big{grid-column:span 1}.work .big:first-child{grid-column:span 2}
+ .work .tall .pic{aspect-ratio:16/9;flex:none}
+ .time{grid-template-columns:1fr 1fr;gap:26px 6px}
+ #contacto .in{grid-template-columns:1fr}.msg{position:static}
+}
+@media(max-width:680px){
+ .hero .btn{flex:1 1 200px}
+ .nums .in{grid-template-columns:1fr 1fr}
+ .work{grid-template-columns:1fr}.work .big,.work .big:first-child,.work a{grid-column:auto}
+ .serv li,.me .in,.two{grid-template-columns:1fr}
+ .time{grid-template-columns:1fr}
+}
+@media(max-width:400px){header img{height:29px}header .btn{padding:6px 14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="in">
+ <a href="#inicio"><img src="assets/logo.png" alt="Andrés Zea Visuals, inicio" width="1353" height="297"></a>
+ <nav aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#servicios">Servicios</a><a href="#proceso">Cómo trabajo</a><a href="#sobre-mi">Sobre mí</a></nav>
+ <a class="btn" href="#contacto">Cotizar</a>
+</div></header>
+<main>
+<div class="hero" id="inicio">
+ <img src="assets/andres-zea.jpg" alt="Retrato de Andrés Zea" width="1600" height="893" fetchpriority="high">
+ <div class="in"><div class="txt">
+  <h1>Edición, animación y cobertura en video para empresas</h1>
+  <p>Soy Andrés Zea, editor y motion designer en Medellín. Convierto entrevistas, cursos y eventos en videos listos para publicar.</p>
+  <div class="acts"><a class="btn" href="#contacto">Pedir cotización</a><a class="btn ghost" href="#trabajos">Ver trabajos</a></div>
+ </div></div>
+</div>
+
+<div class="nums"><div class="in">
+ <div><b>+30</b><span>casos de éxito con testimonios editados</span></div>
+ <div><b>6</b><span>cursos completos producidos y editados</span></div>
+ <div><b>4</b><span>ediciones del Pirani Summit</span></div>
+ <div><b>+10</b><span>años en producción audiovisual</span></div>
+</div></div>
+
+<section id="trabajos"><div class="in">
+ <div class="head"><h2>Trabajos</h2><p>Piezas para Tecnom, Pirani y RD Station. Toca cualquiera para ver el video.</p></div>
+ <div class="work">
+  <a class="big" href="https://www.youtube.com/watch?v=RlCQ4saboZE" target="_blank" rel="noopener"><div class="pic"><img src="assets/caso-diaz.jpg" alt=""></div><div class="cap"><h3>Caso de éxito: concesionario Díaz</h3><p>Tecnom. Edición</p></div></a>
+  <a class="tall" href="https://www.youtube.com/watch?v=0kL_9O1vfh8" target="_blank" rel="noopener"><div class="pic"><img src="assets/videoblog-tecnom.jpg" alt=""></div><div class="cap"><h3>Videoblog: cómo tasar autos usados</h3><p>Tecnom. Edición y animación</p></div></a>
+  <a href="https://drive.google.com/file/d/1IduS1YLBpX0tFGY-FJTtRb4wwXfLOMhp/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/comercial-pirani.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Comercial para Pirani</h3><p>Producción y postproducción</p></div></a>
+  <a href="https://drive.google.com/file/d/136sGItUkllRjGADt4nOPA5KH5JhIw5aL/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/curso-rd.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Curso de Automatización</h3><p>RD Station. Producción y postproducción</p></div></a>
+  <a href="https://www.udemy.com/course/gestion-de-riesgos-de-laft-pld-blanqueo-de-capitales/" target="_blank" rel="noopener"><div class="pic"><img src="assets/cursos-pirani.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Cursos para Pirani en Udemy</h3><p>Producción y postproducción</p></div></a>
+  <a class="tall" href="https://www.youtube.com/watch?v=DVpEoe_P_U8" target="_blank" rel="noopener"><div class="pic"><img src="assets/caso-dportenis.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Caso de éxito: Grupo Dportenis</h3><p>Pirani. Edición</p></div></a>
+  <a class="big" href="https://drive.google.com/file/d/1oeyx1J9axDYdaBKg7UM2892cqxL72lNf/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/evento-rd.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Evento de RD Station</h3><p>Postproducción</p></div></a>
+ </div>
+</div></section>
+
+<section class="serv" id="servicios"><div class="in">
+ <div class="head"><h2>Qué puedo hacer por tu empresa</h2></div>
+ <ul>
+  <li><h3>Casos de éxito y entrevistas</h3><p>Selecciono las mejores respuestas, armo el relato y entrego la pieza con color, sonido, gráficos y subtítulos.</p></li>
+  <li><h3>Cobertura de eventos</h3><p>Una o dos cámaras, por horas o jornada completa. Recibes el material organizado y, si quieres, un resumen editado y reels.</p></li>
+  <li><h3>Cursos online</h3><p>Edición por lecciones con un estilo visual propio: textos y gráficos animados, cortinillas y avatar con IA si lo necesitas.</p></li>
+  <li><h3>Videoblogs y reels</h3><p>Videos para tus redes con ritmo, subtítulos y gráficos de tu marca, en vertical y en horizontal.</p></li>
+  <li><h3>Animación y motion graphics</h3><p>Logo animado, textos en movimiento, cortinillas y paquetes gráficos para que tu equipo los siga usando.</p></li>
+ </ul>
+</div></section>
+
+<section id="proceso"><div class="in">
+ <div class="head"><h2>Cómo trabajo</h2><p>Sabes el precio, la fecha y los cambios incluidos antes de empezar.</p></div>
+ <ol class="time">
+  <li><div class="clip">Cotización</div><p>Me cuentas qué necesitas y te envío alcance, valor y fecha de entrega.</p></li>
+  <li><div class="clip">Material o rodaje</div><p>Grabo yo, o me envías lo que ya tienes: tomas, voz en off, logo y guion.</p></li>
+  <li><div class="clip">Edición y ajustes</div><p>Recibes la primera versión para comentarla. Incluye dos rondas de ajustes por pieza.</p></li>
+  <li><div class="clip">Entrega</div><p>Archivos finales por Google Drive o WeTransfer, en los formatos que acordamos.</p></li>
+ </ol>
+</div></section>
+
+<section class="me" id="sobre-mi"><div class="in">
+ <img src="assets/andres-zea-retrato.jpg" alt="Andrés Zea sonriendo" width="1000" height="1000" loading="lazy">
+ <div><h2>Trabajas directo con quien edita</h2>
+ <p>Llevo más de 10 años en producción audiovisual. Me especializo en testimonios, cursos y contenido para empresas, desde el material en bruto hasta la entrega final.</p>
+ <p>Grabo con Sony FX3 y edito en Premiere Pro y After Effects. Estoy en Medellín y también trabajo en remoto para equipos de otros países.</p></div>
+</div></section>
+
+<section id="contacto"><div class="in">
+ <div><h2>Cuéntame qué necesitas</h2>
+ <form id="brief">
+  <fieldset><legend>Tipo de video</legend>
+   <label class="chip"><input type="radio" name="tipo" id="t1" value="un caso de éxito" checked><span>Caso de éxito</span></label>
+   <label class="chip"><input type="radio" name="tipo" id="t2" value="la cobertura de un evento"><span>Evento</span></label>
+   <label class="chip"><input type="radio" name="tipo" id="t3" value="un curso online"><span>Curso online</span></label>
+   <label class="chip"><input type="radio" name="tipo" id="t4" value="videos para redes"><span>Redes</span></label>
+   <label class="chip"><input type="radio" name="tipo" id="t5" value="una animación"><span>Animación</span></label>
+   <label class="chip"><input type="radio" name="tipo" id="t6" value="un video"><span>Otro</span></label>
+  </fieldset>
+  <div class="two">
+   <div><label class="f" for="nombre">Tu nombre y empresa</label><input class="t" id="nombre" autocomplete="name" maxlength="90" placeholder="Ej. Laura, de Acme"></div>
+   <div><label class="f" for="fecha">¿Para cuándo?</label><input class="t" id="fecha" maxlength="60" placeholder="Ej. mediados de febrero"></div>
+  </div>
+  <div><label class="f" for="detalle">Cuéntame un poco más</label><textarea id="detalle" maxlength="700" placeholder="Cuántos videos, duración, ciudad, si ya tienes material"></textarea></div>
+ </form></div>
+ <div class="msg"><h3>Tu mensaje</h3><output id="txt" for="brief"></output>
+  <a class="btn" id="wa" href="https://wa.me/573192785552" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+  <p>WhatsApp <a href="https://wa.me/573192785552" target="_blank" rel="noopener">+57 319 278 5552</a><br>Correo <a href="mailto:andrewz.visuals@gmail.com">andrewz.visuals@gmail.com</a></p>
+ </div>
+</div></section>
+</main>
+<footer><div class="in">
+ <img src="assets/logo.png" alt="Andrés Zea Visuals" width="1353" height="297">
+ <a href="https://www.instagram.com/andrewz.visuals/" target="_blank" rel="noopener">Instagram</a>
+ <a href="https://www.tiktok.com/@andrewz.visuals" target="_blank" rel="noopener">TikTok</a>
+ <a href="https://www.linkedin.com/in/andr%C3%A9s-fernando-zea-garc%C3%ADa-8705b567" target="_blank" rel="noopener">LinkedIn</a>
+ <small>© 2026 Andrés Zea Visuals. Medellín, Colombia.</small>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),f=$('brief'),ids=['nombre','fecha','detalle'];
+const state=()=>({tipo:f.tipo.value,...Object.fromEntries(ids.map(i=>[i,$(i).value]))});
+const draw=()=>{
+  const s=state(),n=s.nombre.trim(),d=s.fecha.trim(),x=s.detalle.trim();
+  const m=`Hola Andrés${n?`, soy ${n}`:''}. Quiero cotizar ${s.tipo}.`+(d?`\nPara cuándo: ${d}`:'')+(x?`\n${x}`:'');
+  $('txt').textContent=m;
+  $('wa').href='https://wa.me/573192785552?text='+encodeURIComponent(m);
+};
+const load=s=>{if(s&&s.tipo){f.tipo.value=s.tipo;ids.forEach(i=>$(i).value=s[i]||'')}draw()};
+f.addEventListener('input',draw);
+f.addEventListener('submit',e=>e.preventDefault());
+draw();
+const h=window.claude?.hot;h?.snapshot?.(state);h?.ready?.(load);
+}
+</script>
+</body>
+</html>
