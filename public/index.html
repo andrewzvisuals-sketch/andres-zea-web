@@ -61,6 +61,7 @@ header .btn{min-height:44px;padding:6px 20px;font-size:15px}
 .work{display:grid;grid-template-columns:repeat(6,1fr);gap:34px 18px}
 .work a{grid-column:span 2;display:flex;flex-direction:column;text-decoration:none}
 .work .big{grid-column:span 4}
+.work .half{grid-column:span 3}
 .pic{position:relative;overflow:hidden;border-radius:18px;background:var(--card);aspect-ratio:16/9}
 .work .tall .pic{aspect-ratio:auto;flex:1}
 .work .tall img{position:absolute;inset:0}
@@ -77,7 +78,7 @@ header .btn{min-height:44px;padding:6px 20px;font-size:15px}
 .vert{margin-top:34px;grid-template-columns:1fr 1fr 1fr 1.9fr}
 .vert a{grid-column:auto}
 .vert .pic{aspect-ratio:auto;height:clamp(280px,29vw,370px)}
-.vert .cap,.duo .cap{align-content:start}
+.vert .cap,.work .cap{align-content:start}
 dialog{border:0;padding:0;background:none;color:var(--ink);max-width:none;max-height:none;margin:auto}
 dialog::backdrop{background:#000000e6}
 dialog video{display:block;max-width:94vw;max-height:80vh;border-radius:14px;background:#000}
@@ -138,17 +139,20 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
  .hero p{margin:18px 0 26px;font-size:17px}
  .hero .txt{max-width:640px}
  nav{display:none}header .btn{margin-left:auto}
- .work{grid-template-columns:1fr 1fr}.work a{grid-column:span 1}.work .big{grid-column:span 1}.work .big:first-child{grid-column:span 2}
+ .work{grid-template-columns:1fr 1fr}.work a{grid-column:span 1}.work .big,.work .half{grid-column:span 1}.work .big:first-child{grid-column:span 2}
  .work .tall .pic{aspect-ratio:16/9;flex:none}
  .vert .pic{height:auto;aspect-ratio:3/4}
  .time{grid-template-columns:1fr 1fr;gap:26px 6px}
  #contacto .in{grid-template-columns:1fr}.msg{position:static}
 }
+@media(min-width:681px) and (max-width:900px){
+ .work .half:last-child,.work:not(:has(.big:first-child)) .big:last-child{grid-column:span 2}
+}
 @media(max-width:680px){
  .hero .btn{flex:1 1 200px}
  .nums .in{grid-template-columns:1fr 1fr}
  .work{grid-template-columns:1fr}.work.vert{grid-template-columns:1fr 1fr;gap:28px 14px}.vert .cred{font-size:12px;padding:4px 9px}.vert h3{font-size:17px}.vert .cap{grid-template-columns:1fr}.vert .cap::after{display:none}
- .work .big,.work .big:first-child,.work a{grid-column:auto}
+ .work .big,.work .big:first-child,.work .half,.work a{grid-column:auto}
  .serv li,.me .in,.two{grid-template-columns:1fr}
  .time{grid-template-columns:1fr}
 }
@@ -180,31 +184,36 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
 </div></div>
 
 <section id="trabajos"><div class="in">
- <div class="head"><h2>Trabajos</h2><p>Tecnom, Pirani, RD Station y clientes de Duende. Toca cualquiera para ver el video.</p></div>
+ <div class="head"><h2>Trabajos</h2><p>Toca cualquiera para ver el video.</p></div>
  <div class="work">
   <a class="big" href="https://www.youtube.com/watch?v=RlCQ4saboZE" target="_blank" rel="noopener"><div class="pic"><img src="assets/caso-diaz.jpg" alt=""></div><div class="cap"><h3>Caso de éxito: concesionario Díaz</h3><p>Tecnom. Edición</p></div></a>
   <a class="tall" href="https://www.youtube.com/watch?v=0kL_9O1vfh8" target="_blank" rel="noopener"><div class="pic"><img src="assets/videoblog-tecnom.jpg" alt=""></div><div class="cap"><h3>Videoblog: cómo tasar autos usados</h3><p>Tecnom. Edición y animación</p></div></a>
-  <a href="https://drive.google.com/file/d/1IduS1YLBpX0tFGY-FJTtRb4wwXfLOMhp/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/comercial-pirani.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Comercial para Pirani</h3><p>Producción y postproducción</p></div></a>
-  <a href="https://drive.google.com/file/d/136sGItUkllRjGADt4nOPA5KH5JhIw5aL/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/curso-rd.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Curso de Automatización</h3><p>RD Station. Producción y postproducción</p></div></a>
-  <a href="https://www.udemy.com/course/gestion-de-riesgos-de-laft-pld-blanqueo-de-capitales/" target="_blank" rel="noopener"><div class="pic"><img src="assets/cursos-pirani.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Cursos para Pirani en Udemy</h3><p>Producción y postproducción</p></div></a>
-  <a class="tall" href="https://www.youtube.com/watch?v=DVpEoe_P_U8" target="_blank" rel="noopener"><div class="pic"><img src="assets/caso-dportenis.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Caso de éxito: Grupo Dportenis</h3><p>Pirani. Edición</p></div></a>
-  <a class="big" href="https://drive.google.com/file/d/1oeyx1J9axDYdaBKg7UM2892cqxL72lNf/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/evento-rd.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Evento de RD Station</h3><p>Postproducción</p></div></a>
+  <a class="half" href="https://www.youtube.com/watch?v=3wcIHNkO2tg" target="_blank" rel="noopener"><div class="pic"><img src="assets/tecnom-leads.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Videoblog: gestionar los leads de Meta</h3><p>Tecnom. Edición y animación</p></div></a>
+  <a class="half" href="https://www.youtube.com/watch?v=m6Z0BU8sst4" target="_blank" rel="noopener"><div class="pic"><img src="assets/tecnom-contenido.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Videoblog: contenido para redes</h3><p>Tecnom. Edición y animación</p></div></a>
  </div>
-
  <div class="head sub"><h3>Con Duende</h3><p>Clientes de la agencia Duende. Yo hice la parte audiovisual que se indica en cada pieza.</p></div>
- <div class="work duo">
-  <a href="video/corona-maestro.mp4" data-video><div class="pic"><img src="assets/duende/corona-maestro.jpg" alt="" loading="lazy"><span class="cred">Corona · Cliente de Duende</span></div><div class="cap"><h3>Entrevista a un maestro pintor</h3><p>Liga Maestra 2026. Edición y animación</p></div></a>
-  <a href="video/colcafe-marca.mp4" data-video><div class="pic"><img src="assets/duende/colcafe-marca.jpg" alt="" loading="lazy"><span class="cred">Colcafé · Cliente de Duende</span></div><div class="cap"><h3>Video de marca en inglés</h3><p>Video con IA, animación y edición</p></div></a>
+ <div class="work">
+  <a class="big" href="video/corona-maestro.mp4" data-video><div class="pic"><img src="assets/duende/corona-maestro.jpg" alt="" loading="lazy"><span class="cred">Corona · Cliente de Duende</span></div><div class="cap"><h3>Entrevista a un maestro pintor</h3><p>Liga Maestra 2026. Edición y animación</p></div></a>
+  <a class="tall" href="video/colcafe-marca.mp4" data-video><div class="pic"><img src="assets/duende/colcafe-marca.jpg" alt="" loading="lazy"><span class="cred">Colcafé · Cliente de Duende</span></div><div class="cap"><h3>Video de marca en inglés</h3><p>Video con IA, animación y edición</p></div></a>
   <a href="video/ternium-colombia.mp4" data-video><div class="pic"><img src="assets/duende/ternium-colombia.jpg" alt="" loading="lazy"><span class="cred">Ternium · Cliente de Duende</span></div><div class="cap"><h3>El acero que ha conectado a Colombia</h3><p>Animación y edición</p></div></a>
   <a href="video/ternium-respaldo.mp4" data-video><div class="pic"><img src="assets/duende/ternium-respaldo.jpg" alt="" loading="lazy"><span class="cred">Ternium · Cliente de Duende</span></div><div class="cap"><h3>Acero con respaldo</h3><p>Animación y edición</p></div></a>
   <a href="video/isvimed-entrevista.mp4" data-video><div class="pic"><img src="assets/duende/isvimed-entrevista.jpg" alt="" loading="lazy"><span class="cred">ISVIMED · Cliente de Duende</span></div><div class="cap"><h3>Entrevista en una casa remodelada</h3><p>Producción, edición y animación</p></div></a>
-  <a href="video/isvimed-avenida.mp4" data-video><div class="pic"><img src="assets/duende/isvimed-avenida.jpg" alt="" loading="lazy"><span class="cred">ISVIMED · Cliente de Duende</span></div><div class="cap"><h3>Recorrido por la Avenida 34</h3><p>Producción, edición y animación</p></div></a>
+  <a class="tall" href="video/isvimed-avenida.mp4" data-video><div class="pic"><img src="assets/duende/isvimed-avenida.jpg" style="object-position:75% 50%" alt="" loading="lazy"><span class="cred">ISVIMED · Cliente de Duende</span></div><div class="cap"><h3>Recorrido por la Avenida 34</h3><p>Producción, edición y animación</p></div></a>
+  <a class="big" href="video/uniban-turbana.mp4" data-video><div class="pic"><img src="assets/duende/uniban-turbana.jpg" alt="" loading="lazy"><span class="cred">Uniban · Cliente de Duende</span></div><div class="cap"><h3>Excelencia e integridad en la planta de Turbana</h3><p>Producción y edición</p></div></a>
  </div>
  <div class="work vert">
   <a href="video/arvi-aves.mp4" data-video><div class="pic"><img src="assets/duende/arvi-aves.jpg" alt="" loading="lazy"><span class="cred">Parque Arví · Cliente de Duende</span></div><div class="cap"><h3>Reel de avistamiento de aves</h3><p>Producción, edición y animación</p></div></a>
   <a href="video/andi-voto.mp4" data-video><div class="pic"><img src="assets/duende/andi-voto.jpg" alt="" loading="lazy"><span class="cred">ANDI · Cliente de Duende</span></div><div class="cap"><h3>Reel sobre el voto</h3><p>Edición</p></div></a>
   <a href="video/arvi-chucha.mp4" data-video><div class="pic"><img src="assets/duende/arvi-chucha.jpg" alt="" loading="lazy"><span class="cred">Parque Arví · Cliente de Duende</span></div><div class="cap"><h3>Pantalla: chucha común</h3><p>Animación</p></div></a>
   <a href="video/arvi-escarabajo.mp4" data-video><div class="pic"><img src="assets/duende/arvi-escarabajo.jpg" alt="" loading="lazy"><span class="cred">Parque Arví · Cliente de Duende</span></div><div class="cap"><h3>Pantalla: escarabajo soldado</h3><p>Animación</p></div></a>
+ </div>
+ <div class="head sub"><h3>Pirani y RD Station</h3></div>
+ <div class="work">
+  <a href="https://drive.google.com/file/d/1IduS1YLBpX0tFGY-FJTtRb4wwXfLOMhp/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/comercial-pirani.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Comercial para Pirani</h3><p>Producción y postproducción</p></div></a>
+  <a href="https://drive.google.com/file/d/136sGItUkllRjGADt4nOPA5KH5JhIw5aL/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/curso-rd.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Curso de Automatización</h3><p>RD Station. Producción y postproducción</p></div></a>
+  <a href="https://www.udemy.com/course/gestion-de-riesgos-de-laft-pld-blanqueo-de-capitales/" target="_blank" rel="noopener"><div class="pic"><img src="assets/cursos-pirani.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Cursos para Pirani en Udemy</h3><p>Producción y postproducción</p></div></a>
+  <a class="tall" href="https://www.youtube.com/watch?v=DVpEoe_P_U8" target="_blank" rel="noopener"><div class="pic"><img src="assets/caso-dportenis.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Caso de éxito: Grupo Dportenis</h3><p>Pirani. Edición</p></div></a>
+  <a class="big" href="https://drive.google.com/file/d/1oeyx1J9axDYdaBKg7UM2892cqxL72lNf/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/evento-rd.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Evento de RD Station</h3><p>Postproducción</p></div></a>
  </div>
 </div></section>
 
