@@ -1,5 +1,7 @@
 {
   "name": "andres-zea-web",
+  "main": "src/index.js",
+  "build": { "command": "node scripts/pesos.mjs" },
   "compatibility_date": "2026-06-04",
-  "assets": { "directory": "./public" }
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/video/*"] }
 }
