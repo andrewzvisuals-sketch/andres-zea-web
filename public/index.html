@@ -71,6 +71,19 @@ header .btn{min-height:44px;padding:6px 20px;font-size:15px}
 .work a:hover .cap::after{transform:translateX(4px)}
 .work p{color:var(--soft);font-size:15px}
 
+.sub{margin:84px 0 34px}
+.sub h3{font-size:clamp(25px,2.7vw,34px);letter-spacing:-.015em}
+.cred{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);padding:5px 11px;border-radius:8px;background:#0A0908e0;font-size:13px;line-height:1.4}
+.vert{margin-top:34px;grid-template-columns:1fr 1fr 1fr 1.9fr}
+.vert a{grid-column:auto}
+.vert .pic{aspect-ratio:auto;height:clamp(280px,29vw,370px)}
+.vert .cap,.duo .cap{align-content:start}
+dialog{border:0;padding:0;background:none;color:var(--ink);max-width:none;max-height:none;margin:auto}
+dialog::backdrop{background:#000000e6}
+dialog video{display:block;max-width:94vw;max-height:80vh;border-radius:14px;background:#000}
+dialog div{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:14px}
+dialog button{font:inherit;cursor:pointer;min-height:44px!important}
+
 .serv{background:#000}
 .serv ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .serv li{display:grid;grid-template-columns:5fr 7fr;gap:6px 40px;padding:26px 0;border-bottom:1px solid var(--line)}
@@ -127,13 +140,15 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
  nav{display:none}header .btn{margin-left:auto}
  .work{grid-template-columns:1fr 1fr}.work a{grid-column:span 1}.work .big{grid-column:span 1}.work .big:first-child{grid-column:span 2}
  .work .tall .pic{aspect-ratio:16/9;flex:none}
+ .vert .pic{height:auto;aspect-ratio:3/4}
  .time{grid-template-columns:1fr 1fr;gap:26px 6px}
  #contacto .in{grid-template-columns:1fr}.msg{position:static}
 }
 @media(max-width:680px){
  .hero .btn{flex:1 1 200px}
  .nums .in{grid-template-columns:1fr 1fr}
- .work{grid-template-columns:1fr}.work .big,.work .big:first-child,.work a{grid-column:auto}
+ .work{grid-template-columns:1fr}.work.vert{grid-template-columns:1fr 1fr;gap:28px 14px}.vert .cred{font-size:12px;padding:4px 9px}.vert h3{font-size:17px}.vert .cap{grid-template-columns:1fr}.vert .cap::after{display:none}
+ .work .big,.work .big:first-child,.work a{grid-column:auto}
  .serv li,.me .in,.two{grid-template-columns:1fr}
  .time{grid-template-columns:1fr}
 }
@@ -165,7 +180,7 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
 </div></div>
 
 <section id="trabajos"><div class="in">
- <div class="head"><h2>Trabajos</h2><p>Piezas para Tecnom, Pirani y RD Station. Toca cualquiera para ver el video.</p></div>
+ <div class="head"><h2>Trabajos</h2><p>Tecnom, Pirani, RD Station y clientes de Duende. Toca cualquiera para ver el video.</p></div>
  <div class="work">
   <a class="big" href="https://www.youtube.com/watch?v=RlCQ4saboZE" target="_blank" rel="noopener"><div class="pic"><img src="assets/caso-diaz.jpg" alt=""></div><div class="cap"><h3>Caso de éxito: concesionario Díaz</h3><p>Tecnom. Edición</p></div></a>
   <a class="tall" href="https://www.youtube.com/watch?v=0kL_9O1vfh8" target="_blank" rel="noopener"><div class="pic"><img src="assets/videoblog-tecnom.jpg" alt=""></div><div class="cap"><h3>Videoblog: cómo tasar autos usados</h3><p>Tecnom. Edición y animación</p></div></a>
@@ -174,6 +189,22 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
   <a href="https://www.udemy.com/course/gestion-de-riesgos-de-laft-pld-blanqueo-de-capitales/" target="_blank" rel="noopener"><div class="pic"><img src="assets/cursos-pirani.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Cursos para Pirani en Udemy</h3><p>Producción y postproducción</p></div></a>
   <a class="tall" href="https://www.youtube.com/watch?v=DVpEoe_P_U8" target="_blank" rel="noopener"><div class="pic"><img src="assets/caso-dportenis.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Caso de éxito: Grupo Dportenis</h3><p>Pirani. Edición</p></div></a>
   <a class="big" href="https://drive.google.com/file/d/1oeyx1J9axDYdaBKg7UM2892cqxL72lNf/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/evento-rd.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Evento de RD Station</h3><p>Postproducción</p></div></a>
+ </div>
+
+ <div class="head sub"><h3>Con Duende</h3><p>Clientes de la agencia Duende. Yo hice la parte audiovisual que se indica en cada pieza.</p></div>
+ <div class="work duo">
+  <a href="video/corona-maestro.mp4" data-video><div class="pic"><img src="assets/duende/corona-maestro.jpg" alt="" loading="lazy"><span class="cred">Corona · Cliente de Duende</span></div><div class="cap"><h3>Entrevista a un maestro pintor</h3><p>Liga Maestra 2026. Edición y animación</p></div></a>
+  <a href="video/colcafe-marca.mp4" data-video><div class="pic"><img src="assets/duende/colcafe-marca.jpg" alt="" loading="lazy"><span class="cred">Colcafé · Cliente de Duende</span></div><div class="cap"><h3>Video de marca en inglés</h3><p>Video con IA, animación y edición</p></div></a>
+  <a href="video/ternium-colombia.mp4" data-video><div class="pic"><img src="assets/duende/ternium-colombia.jpg" alt="" loading="lazy"><span class="cred">Ternium · Cliente de Duende</span></div><div class="cap"><h3>El acero que ha conectado a Colombia</h3><p>Animación y edición</p></div></a>
+  <a href="video/ternium-respaldo.mp4" data-video><div class="pic"><img src="assets/duende/ternium-respaldo.jpg" alt="" loading="lazy"><span class="cred">Ternium · Cliente de Duende</span></div><div class="cap"><h3>Acero con respaldo</h3><p>Animación y edición</p></div></a>
+  <a href="video/isvimed-entrevista.mp4" data-video><div class="pic"><img src="assets/duende/isvimed-entrevista.jpg" alt="" loading="lazy"><span class="cred">ISVIMED · Cliente de Duende</span></div><div class="cap"><h3>Entrevista en una casa remodelada</h3><p>Producción, edición y animación</p></div></a>
+  <a href="video/isvimed-avenida.mp4" data-video><div class="pic"><img src="assets/duende/isvimed-avenida.jpg" alt="" loading="lazy"><span class="cred">ISVIMED · Cliente de Duende</span></div><div class="cap"><h3>Recorrido por la Avenida 34</h3><p>Producción, edición y animación</p></div></a>
+ </div>
+ <div class="work vert">
+  <a href="video/arvi-aves.mp4" data-video><div class="pic"><img src="assets/duende/arvi-aves.jpg" alt="" loading="lazy"><span class="cred">Parque Arví · Cliente de Duende</span></div><div class="cap"><h3>Reel de avistamiento de aves</h3><p>Producción, edición y animación</p></div></a>
+  <a href="video/andi-voto.mp4" data-video><div class="pic"><img src="assets/duende/andi-voto.jpg" alt="" loading="lazy"><span class="cred">ANDI · Cliente de Duende</span></div><div class="cap"><h3>Reel sobre el voto</h3><p>Edición</p></div></a>
+  <a href="video/arvi-chucha.mp4" data-video><div class="pic"><img src="assets/duende/arvi-chucha.jpg" alt="" loading="lazy"><span class="cred">Parque Arví · Cliente de Duende</span></div><div class="cap"><h3>Pantalla: chucha común</h3><p>Animación</p></div></a>
+  <a href="video/arvi-escarabajo.mp4" data-video><div class="pic"><img src="assets/duende/arvi-escarabajo.jpg" alt="" loading="lazy"><span class="cred">Parque Arví · Cliente de Duende</span></div><div class="cap"><h3>Pantalla: escarabajo soldado</h3><p>Animación</p></div></a>
  </div>
 </div></section>
 
@@ -235,7 +266,21 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
  <a href="https://www.linkedin.com/in/andr%C3%A9s-fernando-zea-garc%C3%ADa-8705b567" target="_blank" rel="noopener">LinkedIn</a>
  <small>© 2026 Andrés Zea Visuals. Medellín, Colombia.</small>
 </div></footer>
+<dialog id="ver" aria-label="Video"><video controls playsinline></video><div><span></span><button class="btn ghost" type="button">Cerrar</button></div></dialog>
 <script>
+{
+const d=document.getElementById('ver'),v=d.querySelector('video');
+document.querySelectorAll('[data-video]').forEach(a=>a.addEventListener('click',e=>{
+  if(!d.showModal||e.metaKey||e.ctrlKey)return;
+  e.preventDefault();
+  v.poster=a.querySelector('img').src;v.src=a.href;
+  d.querySelector('span').textContent=a.querySelector('.cred').textContent;
+  d.showModal();v.play().catch(()=>{});
+}));
+d.querySelector('button').addEventListener('click',()=>d.close());
+d.addEventListener('click',e=>{if(e.target===d)d.close()});
+d.addEventListener('close',()=>{v.pause();v.removeAttribute('src');v.load()});
+}
 {
 const $=i=>document.getElementById(i),f=$('brief'),ids=['nombre','fecha','detalle'];
 const state=()=>({tipo:f.tipo.value,...Object.fromEntries(ids.map(i=>[i,$(i).value]))});
