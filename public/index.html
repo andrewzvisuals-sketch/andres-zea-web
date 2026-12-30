@@ -136,7 +136,7 @@ section{padding:clamp(64px,8vw,116px) var(--g)}
 }
 @media(prefers-reduced-motion:reduce){.box .move .s{transition:none}.box .ent .l>*,.top .stage *{animation:none!important}}
 
-.linea{padding:0 var(--g)}
+.linea{padding:0 var(--g) clamp(56px,7vw,96px)}
 #p4{position:relative;overflow:hidden;max-width:1240px;margin:auto;border-radius:24px;background:#161411;height:248px;--w:2600px}
 #p4 .tl{position:absolute;left:0;top:0;height:100%;width:calc(var(--w)*2);display:flex;animation:mv 46s linear infinite}
 #p4 .half{position:relative;width:var(--w);height:100%;flex:none}
@@ -153,27 +153,38 @@ section{padding:clamp(64px,8vw,116px) var(--g)}
 
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:40px}
 .head p{color:var(--soft);max-width:28em}
-.work{display:grid;grid-template-columns:repeat(6,1fr);gap:34px 18px}
-.work a{grid-column:span 2;display:flex;flex-direction:column;text-decoration:none}
-.work .big{grid-column:span 4}
-.work .half{grid-column:span 3}
-.pic{position:relative;overflow:hidden;border-radius:18px;background:var(--card);aspect-ratio:16/9}
-.work .tall .pic{aspect-ratio:auto;flex:1}
-.work .tall img{position:absolute;inset:0}
-.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:transform .5s}
-.work a:hover img{transform:scale(1.03)}
-.cap{display:grid;grid-template-columns:1fr auto;gap:0 14px;margin-top:16px}
-.cap::after{content:"";grid-area:1/2;margin-top:5px;width:0;height:0;align-self:start;border:8px solid #0000;border-left:13px solid var(--gold);border-right:0;transition:transform .2s}
-.work a:hover .cap::after{transform:translateX(4px)}
-.work p{color:var(--soft);font-size:15px}
+.dest{padding:0 var(--g) clamp(64px,8vw,110px);font-size:16px;line-height:1.55}.dest>*{max-width:1240px;margin-left:auto;margin-right:auto}
+.dh{display:flex;align-items:center;gap:22px;margin-bottom:26px}
+.dh h2{font-weight:500;letter-spacing:-.03em;font-size:clamp(34px,4.4vw,56px);line-height:1.1}
+.dh div{margin-left:auto;display:flex;align-items:center;gap:8px}
+.dh button{border:0;background:none;color:var(--ink);padding:0;cursor:pointer}
+.dh .g{width:38px;height:44px;display:grid;align-items:center}
+.dh .g i{display:block;height:4px;border-radius:2px;background:#4a4338;overflow:hidden}
+.dh .g i::after{content:"";display:block;height:100%;background:var(--gold);transform:scaleX(var(--p,0));transform-origin:0 0}
+.dh .st{width:44px;height:44px;border:1px solid #6b5a3a;border-radius:50%;display:grid;place-items:center;margin-left:8px}
+.dh svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#dest{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:18px;height:clamp(440px,46vw,580px)}
+.d{position:relative;overflow:hidden;border-radius:24px;background:#161411}.d:first-child{grid-row:1/3}
+.d article{position:absolute;inset:0}
+.d article.ent{animation:wipe .95s cubic-bezier(.7,0,.2,1) both;animation-delay:var(--e)}
+@keyframes wipe{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+.d img,.d video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;transform:scale(1.035)}
+.d article::after{content:"";position:absolute;inset:0;background:linear-gradient(#0a090800 36%,#0a0908b8 66%,#0a0908f2 88%)}.d:first-child article::after{background:linear-gradient(#0a090800 50%,#0a0908e0)}
+.d .ti{position:absolute;z-index:2;left:22px;right:22px;bottom:18px;font-size:18px;font-weight:500;line-height:1.3}
+.d:first-child .ti{font-size:clamp(20px,2vw,26px);left:28px;bottom:24px}
+.d .ti span{display:block;font-size:15px;font-weight:400;color:#DAD3C6;margin-top:2px}
+.d .cr{position:absolute;z-index:2;right:14px;top:14px;font-size:14px;padding:5px 12px;border-radius:10px;background:#0a0908b3}
+.mas{display:block;margin-top:24px;min-height:50px;padding:8px 24px;border:0;border-radius:14px;background:none;box-shadow:inset 0 0 0 1px #8a744a;color:var(--ink);font:500 16px Poppins,sans-serif;cursor:pointer}
+.mas:hover{background:#2A2116}
+.dest .fila{margin-left:auto;margin-right:auto}
+#todos{columns:2;column-gap:56px;margin-top:20px}#todos[hidden]{display:none}
+#todos p{display:flex;gap:18px;justify-content:space-between;padding:12px 0;border-bottom:1px solid #2e2a23;break-inside:avoid}
+#todos span{flex:none;color:#B9B2A6;text-align:right;font-size:15px}
+.d a{position:absolute;inset:0;z-index:3;border-radius:24px}.d a:focus-visible{outline-offset:-5px;border-radius:24px}
+.d article>i{position:absolute;z-index:2;right:22px;bottom:26px;border:8px solid #0000;border-left:13px solid var(--gold);border-right:0;transition:transform .2s}.d article:hover>i{transform:translateX(4px)}
+.d .ti{padding-right:22px}
+#todos p a{text-decoration:none}#todos p a:hover{color:var(--gold)}
 
-.sub{margin:84px 0 34px}
-.sub h3{font-size:clamp(25px,2.7vw,34px);letter-spacing:-.015em}
-.cred{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);padding:5px 11px;border-radius:8px;background:#0A0908e0;font-size:13px;line-height:1.4}
-.vert{margin-top:34px;grid-template-columns:1fr 1fr 1fr 1.9fr}
-.vert a{grid-column:auto}
-.vert .pic{aspect-ratio:auto;height:clamp(280px,29vw,370px)}
-.vert .cap,.work .cap{align-content:start}
 dialog{border:0;padding:0;background:none;color:var(--ink);max-width:none;max-height:none;margin:auto}
 dialog::backdrop{background:#000000e6}
 dialog video{display:block;max-width:94vw;max-height:80vh;border-radius:14px;background:#000}
@@ -228,24 +239,23 @@ footer a:hover{color:var(--ink)}
 footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
 
 @media(max-width:900px){
- .work{grid-template-columns:1fr 1fr}.work a{grid-column:span 1}.work .big,.work .half{grid-column:span 1}.work .big:first-child{grid-column:span 2}
- .work .tall .pic{aspect-ratio:16/9;flex:none}
- .vert .pic{height:auto;aspect-ratio:3/4}
  .time{grid-template-columns:1fr 1fr;gap:26px 6px}
  #contacto .in{grid-template-columns:1fr}.msg{position:static}
 }
-@media(min-width:681px) and (max-width:900px){
- .work .half:last-child,.work:not(:has(.big:first-child)) .big:last-child{grid-column:span 2}
-}
 @media(max-width:680px){
- .work{grid-template-columns:1fr}.work.vert{grid-template-columns:1fr 1fr;gap:28px 14px}.vert .cred{font-size:12px;padding:4px 9px}.vert h3{font-size:17px}.vert .cap{grid-template-columns:1fr}.vert .cap::after{display:none}
- .work .big,.work .big:first-child,.work .half,.work a{grid-column:auto}
  .serv li,.me .in,.two{grid-template-columns:1fr}
  .time{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:899px){
+ #dest{grid-template-columns:1fr;grid-template-rows:260px 190px 190px;height:auto;gap:12px}.d:first-child{grid-row:auto}
+ .d .ti{left:14px;right:12px;bottom:12px;font-size:16px}.d:first-child .ti{left:18px;bottom:16px}.d .ti span{font-size:14px}
+ .dh{gap:10px;flex-wrap:wrap}.dh .g{width:26px}
+ .d article>i{right:14px;bottom:20px}
+}
+@media(max-width:620px){#todos{columns:auto}}
 @media(max-width:899px){#p4{--w:1430px}#p4 .tl{animation-duration:30s}}
-@media(prefers-reduced-motion:reduce){#p4 .tl{animation:none}}
+@media(prefers-reduced-motion:reduce){.d article.ent{animation:none}#p4 .tl{animation:none}}
 </style>
 </head>
 <body>
@@ -258,7 +268,7 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
   <nav aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#servicios">Servicios</a><a href="#contacto">Cotizar</a></nav>
   <div class="say">
     <h1>Grabación y edición de video para empresas</h1>
-    <div class="acts"><a class="btn" href="#contacto">Pedir cotización</a><a class="btn ghost" href="#destacados">Ver trabajos</a></div>
+    <div class="acts"><a class="btn" href="#contacto">Pedir cotización</a><a class="btn ghost" href="#trabajos">Ver trabajos</a></div>
   </div>
   <div class="side"><p>Andrés Zea</p><p>Realizador y editor de video en Medellín</p></div>
   <p class="who">Videos para <b>Tecnom</b> y <b>Pirani</b>, y para clientes de Duende: <b>Uniban, Corona</b> y <b>Ternium</b>.</p>
@@ -286,39 +296,11 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
   <div id="p4"><div class="tl"></div><div class="ph"></div><div class="tc" aria-hidden="true">00:00:00:00</div></div>
 </section>
 
-<section id="trabajos"><div class="in">
- <div class="head"><h2>Trabajos</h2><p>Toca cualquiera para ver el video.</p></div>
- <div class="work">
-  <a class="big" href="https://www.youtube.com/watch?v=RlCQ4saboZE" target="_blank" rel="noopener"><div class="pic"><img src="assets/caso-diaz.jpg" alt=""></div><div class="cap"><h3>Caso de éxito: concesionario Díaz</h3><p>Tecnom. Edición</p></div></a>
-  <a class="tall" href="https://www.youtube.com/watch?v=0kL_9O1vfh8" target="_blank" rel="noopener"><div class="pic"><img src="assets/videoblog-tecnom.jpg" alt=""></div><div class="cap"><h3>Videoblog: cómo tasar autos usados</h3><p>Tecnom. Edición y animación</p></div></a>
-  <a class="half" href="https://www.youtube.com/watch?v=3wcIHNkO2tg" target="_blank" rel="noopener"><div class="pic"><img src="assets/tecnom-leads.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Videoblog: gestionar los leads de Meta</h3><p>Tecnom. Edición y animación</p></div></a>
-  <a class="half" href="https://www.youtube.com/watch?v=m6Z0BU8sst4" target="_blank" rel="noopener"><div class="pic"><img src="assets/tecnom-contenido.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Videoblog: contenido para redes</h3><p>Tecnom. Edición y animación</p></div></a>
- </div>
- <div class="head sub"><h3>Con Duende</h3><p>Clientes de la agencia Duende. Yo hice la parte audiovisual que se indica en cada pieza.</p></div>
- <div class="work">
-  <a class="big" href="video/uniban-turbana.mp4" data-video><div class="pic"><img src="assets/duende/uniban-turbana.jpg" alt="" loading="lazy"><span class="cred">Uniban · Cliente de Duende</span></div><div class="cap"><h3>Excelencia e integridad en la planta de Turbana</h3><p>Producción y edición</p></div></a>
-  <a class="tall" href="video/isvimed-avenida.mp4" data-video><div class="pic"><img src="assets/duende/isvimed-avenida.jpg" style="object-position:75% 50%" alt="" loading="lazy"><span class="cred">ISVIMED · Cliente de Duende</span></div><div class="cap"><h3>Recorrido por la Avenida 34</h3><p>Producción, edición y animación</p></div></a>
-  <a class="big" href="video/corona-maestro.mp4" data-video><div class="pic"><img src="assets/duende/corona-maestro.jpg" alt="" loading="lazy"><span class="cred">Corona · Cliente de Duende</span></div><div class="cap"><h3>Entrevista a un maestro pintor</h3><p>Liga Maestra 2026. Edición y animación</p></div></a>
-  <a class="tall" href="video/colcafe-marca.mp4" data-video><div class="pic"><img src="assets/duende/colcafe-marca.jpg" alt="" loading="lazy"><span class="cred">Colcafé · Cliente de Duende</span></div><div class="cap"><h3>Video de marca en inglés</h3><p>Video con IA, animación y edición</p></div></a>
-  <a href="video/isvimed-entrevista.mp4" data-video><div class="pic"><img src="assets/duende/isvimed-entrevista.jpg" alt="" loading="lazy"><span class="cred">ISVIMED · Cliente de Duende</span></div><div class="cap"><h3>Entrevista en una casa remodelada</h3><p>Producción, edición y animación</p></div></a>
-  <a href="video/ternium-respaldo.mp4" data-video><div class="pic"><img src="assets/duende/ternium-respaldo.jpg" alt="" loading="lazy"><span class="cred">Ternium · Cliente de Duende</span></div><div class="cap"><h3>Acero con respaldo</h3><p>Animación y edición</p></div></a>
-  <a href="video/ternium-colombia.mp4" data-video><div class="pic"><img src="assets/duende/ternium-colombia.jpg" alt="" loading="lazy"><span class="cred">Ternium · Cliente de Duende</span></div><div class="cap"><h3>El acero que ha conectado a Colombia</h3><p>Animación y edición</p></div></a>
- </div>
- <div class="work vert">
-  <a href="video/arvi-aves.mp4" data-video><div class="pic"><img src="assets/duende/arvi-aves.jpg" alt="" loading="lazy"><span class="cred">Parque Arví · Cliente de Duende</span></div><div class="cap"><h3>Reel de avistamiento de aves</h3><p>Producción, edición y animación</p></div></a>
-  <a href="video/andi-voto.mp4" data-video><div class="pic"><img src="assets/duende/andi-voto.jpg" alt="" loading="lazy"><span class="cred">ANDI · Cliente de Duende</span></div><div class="cap"><h3>Reel sobre el voto</h3><p>Edición</p></div></a>
-  <a href="video/arvi-chucha.mp4" data-video><div class="pic"><img src="assets/duende/arvi-chucha.jpg" alt="" loading="lazy"><span class="cred">Parque Arví · Cliente de Duende</span></div><div class="cap"><h3>Pantalla: chucha común</h3><p>Animación</p></div></a>
-  <a href="video/arvi-escarabajo.mp4" data-video><div class="pic"><img src="assets/duende/arvi-escarabajo.jpg" alt="" loading="lazy"><span class="cred">Parque Arví · Cliente de Duende</span></div><div class="cap"><h3>Pantalla: escarabajo soldado</h3><p>Animación</p></div></a>
- </div>
- <div class="head sub"><h3>Pirani y RD Station</h3></div>
- <div class="work">
-  <a href="https://drive.google.com/file/d/1IduS1YLBpX0tFGY-FJTtRb4wwXfLOMhp/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/comercial-pirani.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Comercial para Pirani</h3><p>Producción y postproducción</p></div></a>
-  <a href="https://drive.google.com/file/d/136sGItUkllRjGADt4nOPA5KH5JhIw5aL/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/curso-rd.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Curso de Automatización</h3><p>RD Station. Producción y postproducción</p></div></a>
-  <a href="https://www.udemy.com/course/gestion-de-riesgos-de-laft-pld-blanqueo-de-capitales/" target="_blank" rel="noopener"><div class="pic"><img src="assets/cursos-pirani.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Cursos para Pirani en Udemy</h3><p>Producción y postproducción</p></div></a>
-  <a class="tall" href="https://www.youtube.com/watch?v=DVpEoe_P_U8" target="_blank" rel="noopener"><div class="pic"><img src="assets/caso-dportenis.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Caso de éxito: Grupo Dportenis</h3><p>Pirani. Edición</p></div></a>
-  <a class="big" href="https://drive.google.com/file/d/1oeyx1J9axDYdaBKg7UM2892cqxL72lNf/view" target="_blank" rel="noopener"><div class="pic"><img src="assets/evento-rd.jpg" alt="" loading="lazy"></div><div class="cap"><h3>Evento de RD Station</h3><p>Postproducción</p></div></a>
- </div>
-</div></section>
+<section class="dest" id="trabajos" aria-label="Trabajos">
+  <div class="dh"><h2>Trabajos</h2><div id="dg"></div></div>
+  <div id="dest"><div class="d"></div><div class="d"></div><div class="d"></div></div>
+  <div class="fila"><button class="mas" aria-expanded="false" aria-controls="todos">Ver todos los trabajos</button><div id="todos" hidden></div></div>
+</section>
 
 <section class="serv" id="servicios"><div class="in">
  <div class="head"><h2>Qué puedo hacer por tu empresa</h2></div>
@@ -492,13 +474,13 @@ if(!still)requestAnimationFrame(function f(t){const dt=Math.max(0,Math.min(.05,(
 }
 {
 const d=document.getElementById('ver'),v=d.querySelector('video');
-document.querySelectorAll('[data-video]').forEach(a=>a.addEventListener('click',e=>{
-  if(!d.showModal||e.metaKey||e.ctrlKey)return;
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-video]');
+  if(!a||!d.showModal||e.metaKey||e.ctrlKey)return;
   e.preventDefault();
-  v.poster=a.querySelector('img').src;v.src=a.href;
-  d.querySelector('span').textContent=a.querySelector('.cred').textContent;
+  v.src=a.href;d.querySelector('span').textContent=a.dataset.video;
   d.showModal();v.play().catch(()=>{});
-}));
+});
 d.querySelector('button').addEventListener('click',()=>d.close());
 d.addEventListener('click',e=>{if(e.target===d)d.close()});
 d.addEventListener('close',()=>{if(d.open)return;v.pause();v.removeAttribute('src');v.load()});
@@ -529,6 +511,52 @@ const z=n=>String(n).padStart(2,'0');
 const box=document.getElementById('p4'),tc=box.querySelector('.tc'),tl=box.querySelector('.tl');let on=false;
 new IntersectionObserver(e=>{on=e.at(-1).isIntersecting;tl.style.animationPlayState=on?'running':'paused'}).observe(box);
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)requestAnimationFrame(function f(t){if(on){const q=Math.floor(t/1000*24);tc.textContent=`00:${z(Math.floor(q/1440)%60)}:${z(Math.floor(q/24)%60)}:${z(q%24)}`}requestAnimationFrame(f)});
+}
+{
+// tres destacados que rotan: cada grupo es [caja grande, arriba, abajo]
+const PE='Producción, edición y animación',EA='Edición y animación',PP='Producción y postproducción';
+const P={ // t título, c cliente, r rol, i imagen, v clip, d cliente de Duende
+ isv:{u:'video/isvimed-entrevista.mp4',t:'Entrevista en una casa remodelada',c:'ISVIMED',r:PE,i:'assets/portada/isvimed.jpg',v:'isvimed',d:1},
+ uniban:{u:'video/uniban-turbana.mp4',t:'Excelencia e integridad en la planta de Turbana',c:'Uniban',r:'Producción y edición',i:'assets/portada/uniban.jpg',v:'uniban',d:1},
+ vlog:{u:'https://www.youtube.com/watch?v=3wcIHNkO2tg',t:'Videoblog: gestionar los leads de Meta',c:'Tecnom',r:EA,i:'assets/portada/tecnom.jpg',v:'tecnom'},
+ av34:{u:'video/isvimed-avenida.mp4',t:'Recorrido por la Avenida 34',c:'ISVIMED',r:PE,i:'assets/portada/avenida.jpg',v:'avenida',d:1},
+ arvi:{u:'video/arvi-aves.mp4',t:'Reel de avistamiento de aves',c:'Parque Arví',r:PE,i:'assets/portada/arvi.jpg',v:'arvi',d:1},
+ corona:{u:'video/corona-maestro.mp4',t:'Entrevista a un maestro pintor',c:'Corona',r:EA,i:'assets/portada/corona.jpg',v:'corona',d:1},
+ tasar:{u:'https://www.youtube.com/watch?v=0kL_9O1vfh8',t:'Videoblog: cómo tasar autos usados',c:'Tecnom',r:EA,i:'assets/videoblog-tecnom.jpg'},
+ rd:{u:'https://drive.google.com/file/d/136sGItUkllRjGADt4nOPA5KH5JhIw5aL/view',t:'Curso de Automatización',c:'RD Station',r:PP,i:'assets/curso-rd.jpg'},
+ pirani:{u:'https://drive.google.com/file/d/1IduS1YLBpX0tFGY-FJTtRb4wwXfLOMhp/view',t:'Comercial para Pirani',c:'Pirani',r:PP,i:'assets/comercial-pirani.jpg'},
+ ternium:{u:'video/ternium-respaldo.mp4',t:'Acero con respaldo',c:'Ternium',r:'Animación y edición',i:'assets/portada/ternium.jpg',v:'ternium',d:1},
+ evento:{u:'https://drive.google.com/file/d/1oeyx1J9axDYdaBKg7UM2892cqxL72lNf/view',t:'Evento de RD Station',c:'RD Station',r:'Postproducción',i:'assets/evento-rd.jpg'},
+ redes:{u:'https://www.youtube.com/watch?v=m6Z0BU8sst4',t:'Videoblog: contenido para redes',c:'Tecnom',r:EA,i:'assets/tecnom-contenido.jpg'}
+};
+const G=[['isv','uniban','vlog'],['av34','arvi','corona'],['evento','rd','pirani'],['ternium','redes','tasar']],T=5000;
+const otros=[['Caso de éxito: concesionario Díaz','Tecnom','https://www.youtube.com/watch?v=RlCQ4saboZE'],['Cursos para Pirani en Udemy','Pirani','https://www.udemy.com/course/gestion-de-riesgos-de-laft-pld-blanqueo-de-capitales/'],['Caso de éxito: Grupo Dportenis','Pirani','https://www.youtube.com/watch?v=DVpEoe_P_U8'],['El acero que ha conectado a Colombia','Ternium · Duende','video/ternium-colombia.mp4'],['Reel sobre el voto','ANDI · Duende','video/andi-voto.mp4'],['Pantalla: chucha común','Parque Arví · Duende','video/arvi-chucha.mp4'],['Pantalla: escarabajo soldado','Parque Arví · Duende','video/arvi-escarabajo.mp4']];
+const en=(u,cap,txt)=>`<a href="${u}" ${u.startsWith('video/')?`data-video="${cap}"`:'target="_blank" rel="noopener"'}${txt?'':` aria-label="Ver video: ${cap}"`}>${txt||''}</a>`;
+const visor=document.getElementById('ver');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,q=s=>document.querySelector(s),ds=[...document.querySelectorAll('.d')],dg=q('#dg');
+let g=-1,ms=0,t0=0,vis=false,stop=still,over=false;
+G.forEach((_,i)=>{const b=document.createElement('button');b.className='g';b.setAttribute('aria-label',`Grupo ${i+1} de ${G.length}`);b.innerHTML='<i></i>';b.onclick=()=>pon(i);dg.append(b)});
+const st=document.createElement('button');st.className='st';dg.append(st);
+const ico=()=>{st.setAttribute('aria-label',stop?'Continuar':'Pausar');st.innerHTML=`<svg viewBox="0 0 24 24"><path d="${stop?'M8 5l11 7-11 7z':'M9 6v12M15 6v12'}"/></svg>`};ico();
+st.onclick=()=>{stop=!stop;ico()};
+const play=()=>ds.forEach(d=>d.querySelectorAll('video').forEach(v=>{if(vis&&!still)v.play().catch(()=>{});else v.pause()}));
+function pon(n){
+  if(n===g)return;const first=g<0;g=n;ms=0;
+  ds.forEach((d,i)=>{const p=P[G[n][i]],a=document.createElement('article');
+    a.innerHTML=`<img src="${p.i}" alt="">${p.v?`<video muted loop playsinline preload="metadata" poster="${p.i}" src="video/portada-${p.v}.mp4"></video>`:''}${p.d?`<span class="cr">${p.c} · Cliente de Duende</span>`:''}<p class="ti">${p.t}<span>${p.d?'':p.c+'. '}${p.r}</span></p><i></i>${en(p.u,p.t+'. '+p.c+(p.d?' · Cliente de Duende':''))}`;
+    const v=a.querySelector('video');if(v)v.muted=true;
+    if(!first){a.className='ent';a.style.setProperty('--e',i*.14+'s')}
+    const old=[...d.children];old.forEach(o=>{o.inert=true});d.append(a);if(first||still)old.forEach(o=>o.remove());else setTimeout(()=>old.forEach(o=>o.remove()),1400)});
+  G[(n+1)%G.length].forEach(k=>{new Image().src=P[k].i});play();
+}
+const caja=q('#dest');caja.onpointerenter=e=>{if(e.pointerType==='mouse')over=true};caja.onpointerleave=()=>{over=false};
+caja.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))over=true});caja.addEventListener('focusout',()=>{over=false});
+new IntersectionObserver(e=>{vis=e.at(-1).isIntersecting;play()},{threshold:.2}).observe(caja);
+pon(0);
+requestAnimationFrame(function f(t){const dt=Math.min(100,Math.max(0,t-t0));t0=t;if(vis&&!stop&&!over&&!visor.open){ms+=dt;if(ms>=T)pon((g+1)%G.length)}
+  [...dg.querySelectorAll('.g')].forEach((b,i)=>{b.style.setProperty('--p',i===g?(stop?1:ms/T):0)});requestAnimationFrame(f)});
+q('#todos').innerHTML=G.flat().map(k=>[P[k].t,P[k].c+(P[k].d?' · Duende':''),P[k].u]).concat(otros).map(o=>`<p>${en(o[2],o[0]+'. '+o[1].replace('· Duende','· Cliente de Duende'),o[0])}<span>${o[1]}</span></p>`).join('');
+q('.mas').onclick=e=>{const o=q('#todos').hidden;q('#todos').hidden=!o;e.target.setAttribute('aria-expanded',o);e.target.textContent=o?'Ocultar la lista':'Ver todos los trabajos'};
 }
 </script>
 </body>
