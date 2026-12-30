@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <title>Andrés Zea Visuals</title>
-<meta name="claude:search" content="Página web de Andrés Zea Visuals, editor de video y motion designer en Medellín. Muestra trabajos con enlace al video, servicios, forma de trabajo y un formulario corto que arma el mensaje de WhatsApp para pedir cotización. Estilo oscuro con dorado y retrato de portada. También: portafolio, sitio web, landing.">
+<meta name="claude:search" content="Página web de Andrés Zea Visuals, productor y editor de video en Medellín. Muestra trabajos con enlace al video, servicios, forma de trabajo y un formulario corto que arma el mensaje de WhatsApp para pedir cotización. Estilo oscuro con dorado y retrato de portada. También: portafolio, sitio web, landing.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Edición de video, animación y cobertura de eventos para empresas. Casos de éxito, cursos online, videoblogs y reels. Medellín y remoto.">
+<meta name="description" content="Grabación y edición de video para empresas: entrevistas, eventos, cursos online, videoblogs y reels. Medellín y remoto.">
 <link rel="canonical" href="https://andreszea.xyz/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Andrés Zea Visuals">
-<meta property="og:description" content="Edición de video, animación y cobertura de eventos para empresas. Medellín y remoto.">
+<meta property="og:description" content="Grabación y edición de video para empresas. Medellín y remoto.">
 <meta property="og:url" content="https://andreszea.xyz/">
 <meta property="og:image" content="https://andreszea.xyz/assets/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8'/%3E%3Cpath d='M16 6l7 7-7 7-7-7zM9 23h14v3H9z' fill='%23C9962E'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500&display=swap">
 <style>
 :root{--bg:#0A0908;--card:#161411;--line:#2E2A25;--ink:#EDE7DC;--soft:#B9B2A6;--gold:#C9962E;--field:#A8782A;--g:max(5vw,18px)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:400 17px/1.6 Poppins,Avenir,'Century Gothic',sans-serif;overflow-x:clip}
 img{display:block;max-width:100%}
 a{color:inherit}
@@ -36,20 +36,101 @@ section{padding:clamp(64px,8vw,116px) var(--g)}
 .btn.ghost{background:#0a0908b3;color:var(--ink);box-shadow:inset 0 0 0 1px #6b5a38}
 .btn.ghost:hover{background:#2A2116}
 
-header{position:sticky;top:0;z-index:5;background:#0A0908;padding:0 var(--g)}
-header .in{display:flex;align-items:center;gap:30px;min-height:72px}
-header img{height:36px;width:auto}
-nav{margin-left:auto;display:flex;gap:28px}
-nav a{text-decoration:none;font-size:15px;color:var(--soft);padding:12px 0}
-nav a:hover{color:var(--ink)}
-header .btn{min-height:44px;padding:6px 20px;font-size:15px}
-
-.hero{position:relative;padding:0 var(--g);display:flex;min-height:min(780px,calc(100vh - 72px));overflow:hidden}
-.hero>img{position:absolute;right:-9vw;top:0;height:100%;width:82vw;object-fit:cover;object-position:50% 20%;-webkit-mask:linear-gradient(90deg,#0000,#000 42%);mask:linear-gradient(90deg,#0000,#000 42%)}
-.hero .in{position:relative;width:100%;align-self:center;padding:56px 0}
-.hero .txt{max-width:570px}
-.hero p{margin:24px 0 34px;font-size:18px;color:#D8D0C2;max-width:30em}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
+
+.top{--t:.95s cubic-bezier(.7,0,.2,1);font-size:16px;line-height:1.55;padding:18px var(--g) 0}
+.top .stage{position:relative;max-width:1240px;margin:auto;height:clamp(560px,54vw,680px);border-radius:24px;overflow:hidden;container-type:inline-size;background:#1a0f05;isolation:isolate}
+.top .warm{position:absolute;inset:0;background:radial-gradient(62% 85% at 50% 62%,#e2a838 0,#b67a1f 34%,#5c3510 68%,#1f1106 100%)}
+.top #rays{position:absolute;inset:0;width:100%;height:100%}
+.top .panel{position:absolute;z-index:1;top:12px;right:12px;bottom:12px;left:54%;background:#F1ECE2;border-radius:18px}
+.top .word{position:absolute;z-index:2;left:4.2%;top:max(18%,112px);height:1.12em;overflow-y:clip;overflow-x:visible;font:400 20.5cqw/1.12 Anton,Impact,'Arial Narrow',sans-serif;letter-spacing:-.005em;color:#FBF6EC}
+.top .word b{display:block;width:max-content;font-weight:400;transform-origin:0 0;scale:var(--k,1) 1;transform:translateY(110%)}
+.top .word b+b{position:absolute;left:0;top:0}
+.top .word b.ent{transform:none;transition:transform .75s cubic-bezier(.7,0,.2,1)}
+.top .word b.bye{transform:translateY(-110%);transition:transform .75s cubic-bezier(.7,0,.2,1)}
+.top .yo{position:absolute;z-index:3;bottom:-1.5%;height:92%;aspect-ratio:980/813;left:54%;margin-left:0;translate:-58% 0;filter:drop-shadow(0 0 34px #2a150459)}
+.top .yo img{display:block;width:100%;height:100%}
+.top .px{transform:translate3d(calc(var(--mx,0)*var(--d)*1px),calc(var(--my,0)*var(--d)*.5px),0)}
+.top .logo{position:absolute;z-index:5;left:4.2%;top:26px}
+.top .logo img{height:76px;max-width:none;width:auto;display:block}
+.top nav{position:absolute;z-index:5;right:44px;top:34px;display:flex;gap:28px;font-size:15px;font-weight:500;color:#221a10}
+.top nav a{padding:11px 0}.top nav a:hover{color:#8a5f10}
+.top .say{position:absolute;z-index:5;left:4.2%;bottom:38px;width:29%}
+.top h1{letter-spacing:0;font-size:clamp(20px,2.05cqw,25px);line-height:1.32;text-wrap:balance;text-shadow:0 1px 10px #2a1504}
+.top .say .acts{margin-top:22px}
+.top .side{position:absolute;z-index:5;right:44px;top:27%;width:21%;color:#17120b}
+.top .side p:first-child{font-size:15px;color:#805709;font-weight:500}
+.top .side p+p{font-size:clamp(21px,2.2cqw,27px);line-height:1.2;font-weight:500;letter-spacing:-.015em;margin-top:6px}
+.top .who{position:absolute;z-index:5;right:36px;bottom:36px;width:23.5%;padding:18px 20px;border-radius:16px;background:#fffdf8;color:#2c251b;font-size:15px;line-height:1.5;box-shadow:0 6px 24px #3a240a24}
+.top .who b{font-weight:500;color:#17120b}
+.top .panel{animation:pan .9s cubic-bezier(.2,.8,.2,1) both}
+.top .enter{animation:rise 1s .25s cubic-bezier(.2,.8,.2,1) both}
+.top .logo,.top nav,.top .say,.top .side,.top .who{animation:fade .7s .8s both}
+@keyframes pan{from{transform:translateX(104%)}}
+@keyframes rise{from{transform:translateY(12%);opacity:0}}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}}
+.box{--soft:#D8D0C2;--t:.95s cubic-bezier(.7,0,.2,1);font-size:16px;line-height:1.55;padding:28px var(--g) clamp(48px,6vw,84px)}
+.box .car{padding:0;position:relative;max-width:1240px;margin:auto;height:clamp(430px,42vw,540px);overflow:hidden;border-radius:24px;background:#161411;touch-action:pan-y}
+
+.box .s{position:absolute;overflow:hidden;background:#161411;border:0;padding:0;margin:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.box .move .s{transition:left var(--t),top var(--t),width var(--t),height var(--t),border-radius var(--t),opacity .4s}
+.box .s.on{cursor:default}
+.box .s img,.box .s video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.box .s video{opacity:0;transition:opacity .3s}
+.box .s .full{opacity:0}.box .s.on .full,.box .s.out .full{opacity:1}
+.box .s .card{object-position:50% 50%;transition:opacity .35s,transform .35s}
+.box .s:hover .card{transform:scale(1.06)}.box .s.on .card,.box .s.out .card{opacity:0}
+.box .s::before{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff4d}.box .s.on::before,.box .s.out::before{display:none}
+.box .s.play video{opacity:1}
+.box .s::after{content:"";position:absolute;inset:0;background:linear-gradient(#0a090800 45%,#0a0908d9)}
+.box .s.on::after,.box .s.out::after{background:linear-gradient(80deg,#0a0908e6 0,#0a0908a6 26%,#0a090800 56%)}
+.box .s span{position:absolute;z-index:2;left:8px;right:0;bottom:7px;letter-spacing:-.015em;line-height:1.2;text-shadow:0 1px 6px #000c;font-size:14px;font-weight:500;transition:opacity .25s}
+.box .s small{display:none}
+.box .s.on span,.box .s.out span{opacity:0}
+
+.box #bar{position:absolute;z-index:21;top:0;left:0;height:3px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:0 0}
+
+.box .txt{position:absolute;z-index:10;left:clamp(22px,3.4vw,44px);width:42%;bottom:clamp(28px,3.4vw,44px);pointer-events:none}
+.box .l{display:block;overflow:hidden}
+.box .l>*{display:block}
+.box .ent .l>*{animation:up .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.35s + var(--i)*.09s)}
+@keyframes up{from{transform:translateY(110%)}}
+.box #kind{color:#F0C766;font-size:17px}
+.box h2{font-size:clamp(38px,5vw,66px);line-height:1.12;letter-spacing:-.03em;font-weight:500}
+.box #desc{color:var(--soft);font-size:17px;max-width:26em;min-height:3.1em;margin-top:6px}
+
+.box #cred{position:absolute;z-index:10;right:20px;top:20px;font-size:14px;padding:6px 14px;border-radius:10px;background:#0a0908b3}
+.box #cred[hidden]{display:none}
+.box .ctl{position:absolute;z-index:10;bottom:24px;display:flex;align-items:center;gap:10px}
+.box .ctl button{width:46px;height:46px;border-radius:50%;border:1px solid #ffffff80;background:#0a0908b3;color:var(--ink);padding:0;cursor:pointer;display:grid;place-items:center}
+.box .ctl button:hover{border-color:var(--gold);color:var(--gold)}
+.box .ctl svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.box #num{padding:5px 12px;border-radius:10px;background:#0a0908b3;font-size:15px;font-variant-numeric:tabular-nums}
+
+
+@media(max-width:899px){
+ .top nav{display:none}
+ .top{padding:0}
+ .top .stage{border-radius:0;height:auto;padding:min(124vw,620px) var(--g) 30px}
+ .top .warm,.top #rays{bottom:auto;height:min(130vw,660px)}
+ .top .warm{background:radial-gradient(75% 70% at 45% 58%,#e2a838 0,#b67a1f 36%,#5c3510 72%,#1f1106 100%)}
+ .top .panel{top:96px;right:0;left:67%;bottom:auto;height:calc(min(130vw,660px) - 96px);border-radius:18px 0 0 0}
+ .top .word{font-size:29cqw;top:92px;left:var(--g)}
+ .top .yo{height:auto;width:min(104vw,560px);bottom:auto;top:calc(min(130vw,660px) - min(104vw,560px)*.82);left:52%}
+ .top .stage::after{content:"";position:absolute;z-index:4;left:0;right:0;top:calc(min(130vw,660px)*.7);bottom:0;background:linear-gradient(#0a090800,#0A0908 min(35vw,180px))}
+ .top .logo{left:var(--g);top:16px}.top .logo img{height:60px}
+ .top .say,.top .side,.top .who{position:relative;inset:auto;width:auto}
+ .top h1{font-size:26px}
+ .top .side{color:var(--ink);margin-top:30px}.top .side p:first-child{color:#F0C766}
+ .top .who{margin-top:20px}
+ .box .car{height:540px}
+ .box .txt{left:20px;right:20px;width:auto;bottom:178px}
+ .box .s span{display:none}
+ .box .s.on::after,.box .s.out::after{background:linear-gradient(#0a090880 0,#0a090800 24%,#0a0908a6 56%,#0a0908cc)}
+ .box #desc{font-size:16px;min-height:0}
+ .box .ctl{bottom:18px}
+}
+@media(prefers-reduced-motion:reduce){.box .move .s{transition:none}.box .ent .l>*,.top .stage *{animation:none!important}}
 
 .nums{background:var(--field);color:#0A0908;padding:34px var(--g)}
 .nums .in{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
@@ -119,7 +200,7 @@ legend,label.f{padding:0;margin-bottom:10px;display:block}
 input.t,textarea{width:100%;min-height:52px;padding:13px 16px;border-radius:12px;border:1px solid #4a4338;background:var(--card);color:var(--ink);font:inherit;font-size:16px}
 textarea{min-height:104px;resize:vertical}
 ::placeholder{color:#968e81}
-.msg{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,34px);position:sticky;top:96px}
+.msg{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,34px);position:sticky;top:24px}
 .msg output{display:block;margin:16px 0 24px;background:#2A2116;border-radius:4px 16px 16px;padding:16px 18px;white-space:pre-line;overflow-wrap:anywhere;font-size:16px}
 .msg .btn{width:100%}
 .msg p{margin-top:22px;font-size:15px;color:var(--soft)}
@@ -133,12 +214,6 @@ footer a:hover{color:var(--ink)}
 footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
 
 @media(max-width:900px){
- .hero{display:block;min-height:0;padding-bottom:20px}
- .hero>img{position:relative;right:auto;left:calc(-1*var(--g));width:100vw;max-width:none;height:min(88vw,480px);object-position:52% 0;-webkit-mask:linear-gradient(#000 62%,#0000);mask:linear-gradient(#000 62%,#0000)}
- .hero .in{padding:0 0 44px;margin-top:-34px}
- .hero p{margin:18px 0 26px;font-size:17px}
- .hero .txt{max-width:640px}
- nav{display:none}header .btn{margin-left:auto}
  .work{grid-template-columns:1fr 1fr}.work a{grid-column:span 1}.work .big,.work .half{grid-column:span 1}.work .big:first-child{grid-column:span 2}
  .work .tall .pic{aspect-ratio:16/9;flex:none}
  .vert .pic{height:auto;aspect-ratio:3/4}
@@ -149,31 +224,47 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
  .work .half:last-child,.work:not(:has(.big:first-child)) .big:last-child{grid-column:span 2}
 }
 @media(max-width:680px){
- .hero .btn{flex:1 1 200px}
  .nums .in{grid-template-columns:1fr 1fr}
  .work{grid-template-columns:1fr}.work.vert{grid-template-columns:1fr 1fr;gap:28px 14px}.vert .cred{font-size:12px;padding:4px 9px}.vert h3{font-size:17px}.vert .cap{grid-template-columns:1fr}.vert .cap::after{display:none}
  .work .big,.work .big:first-child,.work .half,.work a{grid-column:auto}
  .serv li,.me .in,.two{grid-template-columns:1fr}
  .time{grid-template-columns:1fr}
 }
-@media(max-width:400px){header img{height:29px}header .btn{padding:6px 14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<header><div class="in">
- <a href="#inicio"><img src="assets/logo.png" alt="Andrés Zea Visuals, inicio" width="1353" height="297"></a>
- <nav aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#servicios">Servicios</a><a href="#proceso">Cómo trabajo</a><a href="#sobre-mi">Sobre mí</a></nav>
- <a class="btn" href="#contacto">Cotizar</a>
+<header class="top" id="inicio"><div class="stage" id="stage">
+  <div class="warm"></div><canvas id="rays"></canvas>
+  <div class="panel"></div>
+  <div class="word px" style="--d:-9" id="word" aria-hidden="true"><b class="ent" style="--k:1.04">EDITO</b><b style="--k:.87">ANIMO</b><b style="--k:.885">GRABO</b></div>
+  <div class="yo"><div class="px" style="--d:7;height:100%"><div class="enter" style="height:100%;position:relative"><img src="assets/andres-natural.webp" alt="Retrato de Andrés Zea" width="980" height="813" fetchpriority="high"></div></div></div>
+  <a class="logo" href="#inicio"><img src="assets/logo.png" alt="Andrés Zea Visuals" width="346" height="76"></a>
+  <nav aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#servicios">Servicios</a><a href="#contacto">Cotizar</a></nav>
+  <div class="say">
+    <h1>Edición, animación y cobertura en video para empresas</h1>
+    <div class="acts"><a class="btn" href="#contacto">Pedir cotización</a><a class="btn ghost" href="#destacados">Ver trabajos</a></div>
+  </div>
+  <div class="side"><p>Andrés Zea</p><p>Editor y motion designer en Medellín</p></div>
+  <p class="who">Videos para <b>Tecnom</b> y <b>Pirani</b>, y para clientes de Duende: <b>Corona, Ternium</b> y <b>Uniban</b>.</p>
 </div></header>
 <main>
-<div class="hero" id="inicio">
- <img src="assets/andres-zea.jpg" alt="Retrato de Andrés Zea" width="1600" height="893" fetchpriority="high">
- <div class="in"><div class="txt">
-  <h1>Edición, animación y cobertura en video para empresas</h1>
-  <p>Soy Andrés Zea, editor y motion designer en Medellín. Convierto entrevistas, cursos y eventos en videos listos para publicar.</p>
-  <div class="acts"><a class="btn" href="#contacto">Pedir cotización</a><a class="btn ghost" href="#trabajos">Ver trabajos</a></div>
- </div></div>
+<div class="box">
+<section class="car" id="destacados" aria-roledescription="carrusel" aria-label="Trabajos destacados">
+  <div id="bar"></div>
+  <div class="txt" id="ctxt">
+    <div class="l" style="--i:0"><p id="kind"></p></div>
+    <div class="l" style="--i:1"><h2 id="name"></h2></div>
+    <div class="l" style="--i:2"><p id="desc"></p></div>
+  </div>
+  <p id="cred"></p>
+  <div class="ctl" id="ctl">
+    <button id="prev" aria-label="Trabajo anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button id="next" aria-label="Trabajo siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button id="stop" aria-label="Pausar"><svg viewBox="0 0 24 24"><path id="ico" d="M9 6v12M15 6v12"/></svg></button>
+    <span id="num"></span>
+  </div>
+</section>
 </div>
 
 <div class="nums"><div class="in">
@@ -193,13 +284,13 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
  </div>
  <div class="head sub"><h3>Con Duende</h3><p>Clientes de la agencia Duende. Yo hice la parte audiovisual que se indica en cada pieza.</p></div>
  <div class="work">
+  <a class="big" href="video/uniban-turbana.mp4" data-video><div class="pic"><img src="assets/duende/uniban-turbana.jpg" alt="" loading="lazy"><span class="cred">Uniban · Cliente de Duende</span></div><div class="cap"><h3>Excelencia e integridad en la planta de Turbana</h3><p>Producción y edición</p></div></a>
+  <a class="tall" href="video/isvimed-avenida.mp4" data-video><div class="pic"><img src="assets/duende/isvimed-avenida.jpg" style="object-position:75% 50%" alt="" loading="lazy"><span class="cred">ISVIMED · Cliente de Duende</span></div><div class="cap"><h3>Recorrido por la Avenida 34</h3><p>Producción, edición y animación</p></div></a>
   <a class="big" href="video/corona-maestro.mp4" data-video><div class="pic"><img src="assets/duende/corona-maestro.jpg" alt="" loading="lazy"><span class="cred">Corona · Cliente de Duende</span></div><div class="cap"><h3>Entrevista a un maestro pintor</h3><p>Liga Maestra 2026. Edición y animación</p></div></a>
   <a class="tall" href="video/colcafe-marca.mp4" data-video><div class="pic"><img src="assets/duende/colcafe-marca.jpg" alt="" loading="lazy"><span class="cred">Colcafé · Cliente de Duende</span></div><div class="cap"><h3>Video de marca en inglés</h3><p>Video con IA, animación y edición</p></div></a>
-  <a href="video/ternium-colombia.mp4" data-video><div class="pic"><img src="assets/duende/ternium-colombia.jpg" alt="" loading="lazy"><span class="cred">Ternium · Cliente de Duende</span></div><div class="cap"><h3>El acero que ha conectado a Colombia</h3><p>Animación y edición</p></div></a>
-  <a href="video/ternium-respaldo.mp4" data-video><div class="pic"><img src="assets/duende/ternium-respaldo.jpg" alt="" loading="lazy"><span class="cred">Ternium · Cliente de Duende</span></div><div class="cap"><h3>Acero con respaldo</h3><p>Animación y edición</p></div></a>
   <a href="video/isvimed-entrevista.mp4" data-video><div class="pic"><img src="assets/duende/isvimed-entrevista.jpg" alt="" loading="lazy"><span class="cred">ISVIMED · Cliente de Duende</span></div><div class="cap"><h3>Entrevista en una casa remodelada</h3><p>Producción, edición y animación</p></div></a>
-  <a class="tall" href="video/isvimed-avenida.mp4" data-video><div class="pic"><img src="assets/duende/isvimed-avenida.jpg" style="object-position:75% 50%" alt="" loading="lazy"><span class="cred">ISVIMED · Cliente de Duende</span></div><div class="cap"><h3>Recorrido por la Avenida 34</h3><p>Producción, edición y animación</p></div></a>
-  <a class="big" href="video/uniban-turbana.mp4" data-video><div class="pic"><img src="assets/duende/uniban-turbana.jpg" alt="" loading="lazy"><span class="cred">Uniban · Cliente de Duende</span></div><div class="cap"><h3>Excelencia e integridad en la planta de Turbana</h3><p>Producción y edición</p></div></a>
+  <a href="video/ternium-respaldo.mp4" data-video><div class="pic"><img src="assets/duende/ternium-respaldo.jpg" alt="" loading="lazy"><span class="cred">Ternium · Cliente de Duende</span></div><div class="cap"><h3>Acero con respaldo</h3><p>Animación y edición</p></div></a>
+  <a href="video/ternium-colombia.mp4" data-video><div class="pic"><img src="assets/duende/ternium-colombia.jpg" alt="" loading="lazy"><span class="cred">Ternium · Cliente de Duende</span></div><div class="cap"><h3>El acero que ha conectado a Colombia</h3><p>Animación y edición</p></div></a>
  </div>
  <div class="work vert">
   <a href="video/arvi-aves.mp4" data-video><div class="pic"><img src="assets/duende/arvi-aves.jpg" alt="" loading="lazy"><span class="cred">Parque Arví · Cliente de Duende</span></div><div class="cap"><h3>Reel de avistamiento de aves</h3><p>Producción, edición y animación</p></div></a>
@@ -220,11 +311,12 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
 <section class="serv" id="servicios"><div class="in">
  <div class="head"><h2>Qué puedo hacer por tu empresa</h2></div>
  <ul>
-  <li><h3>Casos de éxito y entrevistas</h3><p>Selecciono las mejores respuestas, armo el relato y entrego la pieza con color, sonido, gráficos y subtítulos.</p></li>
+  <li><h3>Grabación en tu empresa</h3><p>Grabo entrevistas, procesos y recorridos en tus instalaciones y entrego la pieza editada.</p></li>
   <li><h3>Cobertura de eventos</h3><p>Una o dos cámaras, por horas o jornada completa. Recibes el material organizado y, si quieres, un resumen editado y reels.</p></li>
-  <li><h3>Cursos online</h3><p>Edición por lecciones con un estilo visual propio: textos y gráficos animados, cortinillas y avatar con IA si lo necesitas.</p></li>
+  <li><h3>Casos de éxito y entrevistas</h3><p>Selecciono las mejores respuestas, armo el relato y entrego la pieza con color, sonido, gráficos y subtítulos.</p></li>
+  <li><h3>Cursos online</h3><p>Grabación y edición por lecciones con un estilo visual propio, textos en pantalla y avatar con IA si lo necesitas.</p></li>
   <li><h3>Videoblogs y reels</h3><p>Videos para tus redes con ritmo, subtítulos y gráficos de tu marca, en vertical y en horizontal.</p></li>
-  <li><h3>Animación y motion graphics</h3><p>Logo animado, textos en movimiento, cortinillas y paquetes gráficos para que tu equipo los siga usando.</p></li>
+  <li><h3>Animación de apoyo</h3><p>Textos en movimiento, cortinillas y logo animado para completar tus videos.</p></li>
  </ul>
 </div></section>
 
@@ -240,9 +332,9 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
 
 <section class="me" id="sobre-mi"><div class="in">
  <img src="assets/andres-zea-retrato.jpg" alt="Andrés Zea sonriendo" width="1000" height="1000" loading="lazy">
- <div><h2>Trabajas directo con quien edita</h2>
- <p>Llevo más de 10 años en producción audiovisual. Me especializo en testimonios, cursos y contenido para empresas, desde el material en bruto hasta la entrega final.</p>
- <p>Grabo con Sony FX3 y edito en Premiere Pro y After Effects. Estoy en Medellín y también trabajo en remoto para equipos de otros países.</p></div>
+ <div><h2>Trabajas directo con quien graba y edita</h2>
+ <p>Llevo más de 10 años en producción audiovisual. Grabo y edito testimonios, cursos y contenido para empresas, desde el rodaje hasta la entrega final.</p>
+ <p>Grabo con una Sony FX3 y edito en Premiere Pro. Estoy en Medellín y también trabajo en remoto para equipos de otros países.</p></div>
 </div></section>
 
 <section id="contacto"><div class="in">
@@ -277,6 +369,115 @@ footer small{flex-basis:100%;font-size:14px;color:#968e81;margin-top:10px}
 </div></footer>
 <dialog id="ver" aria-label="Video"><video controls playsinline></video><div><span></span><button class="btn ghost" type="button">Cerrar</button></div></dialog>
 <script>
+{
+// d: 1 = cliente de Duende, lleva el crédito
+const works=[
+ {f:'corona',n:'Corona',k:'Edición y animación',t:'Entrevista a un maestro pintor para Liga Maestra 2026.',d:1},
+ {f:'ternium',n:'Ternium',k:'Animación y edición',t:'El acero que conecta a Colombia, contado sobre un mapa animado.',d:1},
+ {f:'uniban',n:'Uniban',k:'Producción y edición',t:'Entrevistas al equipo y recorrido por la planta de Turbana.',d:1},
+ {f:'tecnom',n:'Tecnom',k:'Edición y animación',t:'Videoblog con textos y gráficos animados para concesionarios.',d:0},
+ {f:'arvi',n:'Parque Arví',k:'Producción, edición y animación',t:'Reel para invitar al avistamiento de aves.',d:1}
+];
+const $=i=>document.getElementById(i),hero=$('destacados'),n=works.length,TIME=5500;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let cur=0,busy=false,seen=false,paused=still,left=TIME,last=0;
+
+const els=works.map((w,i)=>{
+  const b=document.createElement('button');b.className='s';
+  b.innerHTML=`<img class="full" src="assets/portada/${w.f}.jpg" alt=""><img class="card" src="assets/portada/${w.f}-card.jpg" alt=""><video muted loop playsinline preload="none" src="video/portada-${w.f}.mp4"></video><span>${w.d?'<small>Cliente de Duende</small>':''}${w.n}</span>`;
+  b.setAttribute('aria-label','Ver '+w.n);
+  const v=b.querySelector('video');v.muted=true;
+  v.addEventListener('playing',()=>b.classList.add('play'));
+  b.addEventListener('click',()=>{if(i!==cur)go(i)});
+  hero.prepend(b);return b;
+});
+
+const box=(e,x,y,w,h,r)=>Object.assign(e.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px',borderRadius:r+'px'});
+function place(skip){
+  const W=hero.clientWidth,H=hero.clientHeight,big=innerWidth>=900;
+  const w=big?104:74,h=w,gap=big?12:10;
+  const x0=big?W-4*w-3*gap-34:20,y=H-h-(big?90:80);
+  $('ctl').style.left=x0+'px';
+  els.forEach((e,i)=>{
+    const p=(i-cur+n)%n;
+    e.classList.toggle('on',p===0);e.tabIndex=p?0:-1;
+    if(i===skip)return;
+    if(p===0){box(e,0,0,W,H,0);e.style.zIndex=1}
+    else{box(e,x0+(p-1)*(w+gap),y,w,h,16);e.style.zIndex=5}
+  });
+}
+function text(){
+  const w=works[cur];
+  $('kind').textContent=w.k;$('name').textContent=w.n;$('desc').textContent=w.t;
+  $('cred').textContent=w.n+' · Cliente de Duende';$('cred').hidden=!w.d;
+  $('num').textContent=(cur+1)+' de '+n;
+  const t=$('ctxt');t.classList.remove('ent');void t.offsetWidth;t.classList.add('ent');
+}
+function video(){
+  els.forEach((e,i)=>{const v=e.querySelector('video');
+    if(i===cur&&!still&&seen){v.preload='auto';v.play().catch(()=>{})}
+    else{v.pause();e.classList.remove('play')}});
+  els[(cur+1)%n].querySelector('video').preload='auto';
+}
+function go(to){
+  if(busy)return;busy=true;left=TIME;
+  const old=cur;cur=(to+n)%n;
+  hero.classList.add('move');
+  els[old].style.zIndex=0;els[old].classList.add('out');
+  place(old);els[cur].style.zIndex=2;
+  text();
+  setTimeout(()=>{ // el trabajo anterior vuelve a la fila de tarjetas
+    hero.classList.remove('move');els[old].classList.remove('out');els[old].style.opacity=0;place();void hero.offsetWidth;
+    hero.classList.add('move');els[old].style.opacity=1;
+    video();busy=false;
+  },still?0:980);
+}
+function pause(p){paused=p;$('stop').setAttribute('aria-label',p?'Continuar':'Pausar');$('ico').setAttribute('d',p?'M8 5l11 7-11 7z':'M9 6v12M15 6v12')}
+function tick(t){
+  const dt=Math.min(100,t-last);last=t;
+  if(!paused&&!busy&&seen){left-=dt;if(left<=0)go(cur+1)}
+  $('bar').style.transform=`scaleX(${1-Math.max(0,left)/TIME})`;
+  requestAnimationFrame(tick);
+}
+$('next').onclick=()=>go(cur+1);$('prev').onclick=()=>go(cur-1);$('stop').onclick=()=>pause(!paused);
+hero.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+let sx=null;
+hero.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+hero.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)go(cur+(d<0?1:-1))});
+addEventListener('resize',()=>{hero.classList.remove('move');place()});
+new IntersectionObserver(e=>{seen=e.at(-1).isIntersecting;video()},{threshold:.35}).observe(hero);
+place();text();video();pause(paused);requestAnimationFrame(tick);
+}
+{
+// portada: palabras, destellos y profundidad con el mouse
+const st=document.getElementById('stage'),cv=document.getElementById('rays'),c=cv.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const ws=[...document.querySelectorAll('#word b')];let k=0,vis=true;
+if(!still)setInterval(()=>{if(!vis||document.hidden)return;
+  const a=ws[k];k=(k+1)%ws.length;const b=ws[k];
+  a.classList.replace('ent','bye');b.classList.remove('bye');void b.offsetWidth;b.classList.add('ent');
+  setTimeout(()=>a.classList.remove('bye'),800)},3400);
+const R=Array.from({length:120},()=>({a:Math.random()*6.283,r:Math.random(),s:.03+Math.random()*.07,l:.05+Math.random()*.13,w:1+Math.random()*4.5,o:.16+Math.random()*.5}));
+let W,H;const size=()=>{const d=Math.min(2,devicePixelRatio);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);c.lineCap='round';if(still)draw(0)};
+function draw(dt){
+  if(!W)return;
+  c.clearRect(0,0,W,H);c.globalCompositeOperation='lighter';
+  const x=W*.52,y=H*.56,m=Math.hypot(W,H)*.6;
+  for(const p of R){p.r+=p.s*dt;if(p.r>1){p.r=.08;p.a=Math.random()*6.283}
+    const A=p.r*m,B=(p.r+p.l*(.4+p.r))*m,q=Math.cos(p.a),z=Math.sin(p.a);
+    const g=c.createLinearGradient(x+q*A,y+z*A,x+q*B,y+z*B),o=p.o*Math.sin(Math.PI*Math.min(1,p.r));
+    g.addColorStop(0,'rgba(255,190,80,0)');g.addColorStop(1,`rgba(255,214,140,${o})`);
+    c.strokeStyle=g;c.lineWidth=p.w*(.5+p.r);c.beginPath();c.moveTo(x+q*A,y+z*A);c.lineTo(x+q*B,y+z*B);c.stroke()}
+}
+new ResizeObserver(size).observe(cv);
+let tx=0,ty=0,mx=0,my=0,t0=0;
+st.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const b=st.getBoundingClientRect();tx=(e.clientX-b.left)/b.width*2-1;ty=(e.clientY-b.top)/b.height*2-1});
+st.addEventListener('pointerleave',()=>{tx=ty=0});
+new IntersectionObserver(e=>{vis=e.at(-1).isIntersecting}).observe(st);
+if(!still)requestAnimationFrame(function f(t){const dt=Math.max(0,Math.min(.05,(t-t0)/1000));t0=t;
+  if(vis){draw(dt);mx+=(tx-mx)*.06;my+=(ty-my)*.06;st.style.setProperty('--mx',mx);st.style.setProperty('--my',my)}
+  requestAnimationFrame(f)});
+}
 {
 const d=document.getElementById('ver'),v=d.querySelector('video');
 document.querySelectorAll('[data-video]').forEach(a=>a.addEventListener('click',e=>{
