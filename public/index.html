@@ -288,7 +288,7 @@ document.querySelectorAll('[data-video]').forEach(a=>a.addEventListener('click',
 }));
 d.querySelector('button').addEventListener('click',()=>d.close());
 d.addEventListener('click',e=>{if(e.target===d)d.close()});
-d.addEventListener('close',()=>{v.pause();v.removeAttribute('src');v.load()});
+d.addEventListener('close',()=>{if(d.open)return;v.pause();v.removeAttribute('src');v.load()});
 }
 {
 const $=i=>document.getElementById(i),f=$('brief'),ids=['nombre','fecha','detalle'];
